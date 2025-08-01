@@ -1,0 +1,38 @@
+{% extends 'index.html' %} {% load static %}
+<title>{% block title %} My imge page {% endblock %}</title>
+
+{% block content %}
+<h1>Hello, this is my image page!</h1>
+<div class="container-fluid">
+  <div class="row">
+    <div class="col-md-6" style="margin: 0 auto">
+      <img
+        src="{% static 'sign.jpg' %}"
+        alt="chat app design"
+        class="img-fluid"
+      />
+    </div>
+    <div class="col-md-6" style="margin: 0 auto">
+      <img
+        src="{% static 'sign.jpg' %}"
+        alt="chat app design"
+        class="img-fluid"
+      />
+    </div>
+    <div class="col-md-6" style="margin: 0 auto">
+      <img
+        src="{% static 'sign.jpg' %}"
+        alt="chat app design"
+        class="img-fluid"
+      />
+    </div>
+    <div class="col-md-6" style="margin: 0 auto">
+      <img
+        src="{% static 'sign.jpg' %}"
+        alt="chat app design"
+        class="img-fluid"
+      />
+    </div>
+  </div>
+</div>
+{% endblock %}

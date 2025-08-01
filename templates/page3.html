@@ -1,0 +1,10 @@
+{% extends 'index.html' %} {% block title %} My third page {% endblock %} 
+{% block content %}
+<h1>Hello, this is my third page!</h1>
+<h2>{{msg}}</h2>
+<ul>
+    {% for i in fruits %}
+    <li>{{i}}</li>
+    {% endfor %}
+</ul>
+{% endblock %}

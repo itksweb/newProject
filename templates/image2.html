@@ -1,0 +1,14 @@
+{% extends 'index.html' %} {% load static %}
+<title>{% block title %} image 2 {% endblock %}</title>
+
+{% block content %}
+<h1>Hello, this is my image 2 page!</h1>
+<div class="container-fluid">
+  <div class="row">
+    <div class="col-md-12" style="margin: 0 auto">
+      {{image}}
+      <img src="{% static image %}" alt="chat app design" class="img-fluid" />
+    </div>
+  </div>
+</div>
+{% endblock %}
